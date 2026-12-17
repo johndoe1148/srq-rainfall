@@ -1,23 +1,23 @@
 # Sarasota County rainfall
 
-Updated **2026-12-16 19:34 EST** from the [Sarasota County Water Atlas](https://www.sarasota.wateratlas.usf.edu/).
+Updated **2026-12-17 02:43 EST** from the [Sarasota County Water Atlas](https://www.sarasota.wateratlas.usf.edu/).
 
 8-hour and 36-hour totals are summed precipitation increments from the Data Mapper graph API, anchored to each gauge's newest sample. 7-day totals come from the Water Atlas rainfall summary. NWS 24h/48h/72h columns are National Weather Service quantitative precipitation forecasts at each gauge.
 
 | Station | Check area | NWS 24h | NWS 48h | NWS 72h | 8h | 36h | 7d | Last updated |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [PH-14 BoB](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=416) | Sod farm and surrounding area | 0.17 | 0.17 | 0.18 | 0.00 | 0.78 | 3.95 | 2026-12-16 18:00 EST |
-| [St Armand's](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=501) | Lido Beach | 0.14 | 0.14 | 0.15 | 0.00 | 0.64 | 4.76 | 2026-12-16 18:00 EST |
-| [Siesta Key](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=502) | Siesta Key | 0.18 | 0.18 | 0.19 | 0.00 | 0.80 | 5.71 | 2026-12-16 18:00 EST |
-| [MS-1 CMR](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=251) | Route 72 East of MSP | 0.12 | 0.12 | 0.14 | 0.00 | 1.07 | 3.32 | 2026-12-16 18:00 EST |
-| [Hidden River MYR-3](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=818) | Old Myakka Bridge | 0.12 | 0.12 | 0.14 | 0.01 | 0.66 | 2.83 | 2026-12-16 18:00 EST |
-| [HC-1  Venice Ave E](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=580) | Venice Airport and surrounding area | 0.15 | 0.15 | 0.16 | 0.00 | 0.83 | 3.21 | 2026-12-16 18:00 EST |
-| Glebe Park | n/a | 0.17 | 0.17 | 0.18 | -- | -- | -- | -- |
-| Pinecraft Park | n/a | 0.15 | 0.15 | 0.16 | -- | -- | -- | -- |
-| Watertower Park | n/a | 0.11 | 0.11 | 0.12 | -- | -- | -- | -- |
-| Nathan Benderson Park | n/a | 0.15 | 0.15 | 0.16 | -- | -- | -- | -- |
-| Lorraine Fields | n/a | 0.16 | 0.16 | 0.17 | -- | -- | -- | -- |
-| Longino Ranch | n/a | 0.09 | 0.09 | 0.11 | -- | -- | -- | -- |
-| Bay Street Park | n/a | 0.15 | 0.15 | 0.16 | -- | -- | -- | -- |
+| [PH-14 BoB](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=416) | Sod farm and surrounding area | 0.13 | 0.14 | 0.14 | 0.00 | 0.42 | 3.94 | 2026-12-17 02:00 EST |
+| [St Armand's](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=501) | Lido Beach | 0.16 | 0.16 | 0.16 | 0.00 | 0.37 | 4.76 | 2026-12-17 02:00 EST |
+| [Siesta Key](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=502) | Siesta Key | 0.15 | 0.15 | 0.15 | 0.00 | 0.36 | 5.71 | 2026-12-17 02:00 EST |
+| [MS-1 CMR](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=251) | Route 72 East of MSP | 0.10 | 0.11 | 0.11 | 0.00 | 0.33 | 3.32 | 2026-12-17 02:00 EST |
+| [Hidden River MYR-3](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=818) | Old Myakka Bridge | 0.12 | 0.13 | 0.14 | 0.00 | 0.30 | 2.83 | 2026-12-17 02:00 EST |
+| [HC-1  Venice Ave E](https://sarasota.wateratlas.usf.edu/datamapper/station.aspx?ds=SARASOTA_ARMS&s=580) | Venice Airport and surrounding area | 0.13 | 0.14 | 0.14 | 0.00 | 0.50 | 3.21 | 2026-12-17 02:00 EST |
+| Glebe Park | n/a | 0.15 | 0.15 | 0.15 | -- | -- | -- | -- |
+| Pinecraft Park | n/a | 0.14 | 0.15 | 0.15 | -- | -- | -- | -- |
+| Watertower Park | n/a | 0.14 | 0.14 | 0.14 | -- | -- | -- | -- |
+| Nathan Benderson Park | n/a | 0.13 | 0.14 | 0.14 | -- | -- | -- | -- |
+| Lorraine Fields | n/a | 0.13 | 0.14 | 0.14 | -- | -- | -- | -- |
+| Longino Ranch | n/a | 0.12 | 0.13 | 0.14 | -- | -- | -- | -- |
+| Bay Street Park | n/a | 0.14 | 0.15 | 0.15 | -- | -- | -- | -- |
 
 All rainfall amounts are inches.
